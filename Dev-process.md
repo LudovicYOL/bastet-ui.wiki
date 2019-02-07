@@ -10,12 +10,12 @@ If you are starting on this project here on github because you read on the slack
 If you ever have a doubt regarding something on the project board or find that it is not up to date, please contact the owner of this repo or [fallback guy TBD].
 
 ### Step 2 : fork that repo
-No seriously, fork it. You may have the rights to commit on master directly but don't. To quote the wise words of Uncle Ben "With great power comes great responsibility". Yes we don't have to overprocess everything but we do need to be extra clean regarding our workflow since we will be working asynchronously. And we do need to be extra extra clean regarding the codebase since people might come on go on the project (cf : [Why](#why-write-a-dev-process-wiki-page-))
+No seriously, fork it. You may have the rights to commit on master directly but don't. To quote the wise words of Uncle Ben "With great power comes great responsibility". Yes we don't have to overprocess everything but we do need to be extra clean regarding our workflow since we will be working asynchronously. And we do need to be extra extra clean regarding the codebase since people might come on go on the project (cf : [Why](#why-write-a-dev-process-wiki-page-)) and commiting on Master might create conflicts for people working on their fork.
 
 ### Step 3 : code
-Story from the project board ? ✅ 
-A fork from Master to work on ? ✅ 
-Your favorite coding setup ? ✅ 
+* Story from the project board ? ✅ 
+* A fork from Master to work on ? ✅ 
+* Your favorite coding setup ? ✅ 
 
 Well mate, you're ready to go ! Nothing much to had here 🐱 
 
