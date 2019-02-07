@@ -1,6 +1,6 @@
 # Development process
 ## Why write a dev process wiki page ?
-Because we expect people to come and go on this project depending on their work commitment and their preferences regarding the features being developed. We are starting to have a good number of alumnis and while not all of them will participate, we expect to a good chunk giving us a hand on that project.
+Because we expect people to come and go on this project depending on their work commitment and their preferences regarding the features being developed. We are starting to have a good number of alumnis and while not all of them will participate, we expect to have a decent number of contributors giving us a hand on Bastet.
 
 ## The Process
 ### Step 1 : check what needs to be done on the project board !
