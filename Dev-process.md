@@ -7,6 +7,8 @@ Because we expect people to come and go on this project depending on their work 
 Sounds pretty stupid but hey, better safe than sorry. 
 If you are starting on this project here on github because you read on the slack about a certain feature you are interested in, check the project board to see what needs to be done about it. Don't rush into writing some code, someone else might already be on it, and this info will be found on the project board ! Furthermore you will be able to pinpoint where the priority is regarding the project needs.
 
+Assign a story to yourself so that everybody knows that you're on the case !
+
 If you ever have a doubt regarding something on the project board or find that it is not up to date, please contact the owner of this repo or [fallback guy TBD].
 
 ### Step 2 : fork that repo
@@ -19,4 +21,15 @@ No seriously, fork it. You may have the rights to commit on master directly but 
 
 Well mate, you're ready to go ! Nothing much to had here 🐱 
 
-### Step 4 : Ask for a pull
+### Step 4 : ask for a pull
+Okay so what you have been working on is running on your set up. Time to merge it into master **BUT** one does not simply merge into master ! What then ? You need to create a pull request first !
+Don't know how ? Here follow the first part of this [tutorial](https://yangsu.github.io/pull-request-tutorial/). Once you have opened your pull request (PR), please notify the bastet channel on slack. That way someone will take charge of the peer review and validation needed to merge into master without risk.
+
+Once again, no direct commit to master, no merge of a PR without a review first. We keep it clean and we do it right.
+
+### Step 5 : rinse and repeat !
+Well, your fork has now been merged with master or maybe it is pending approval, so what's next ? Well back to step 1 and here we go again : 
+1. Check the project board and assign yourself a story
+2. Fork master to work
+3. Code
+4. Open a pull request
