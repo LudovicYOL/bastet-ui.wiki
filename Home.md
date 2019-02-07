@@ -15,4 +15,4 @@ The why(s) of Bastet are rather straightforward and can be summed up as such :
 
 ## How ?
 
-See you in the dev' process page 🐱 
+[The Stack](https://github.com/LudovicYOL/bastet-ui/wiki/The-stack) 🐱
