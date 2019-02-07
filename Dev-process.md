@@ -12,7 +12,7 @@ Assign a story to yourself so that everybody knows that you're on the case !
 If you ever have a doubt regarding something on the project board or find that it is not up to date, please contact [Ludovic](https://github.com/LudovicYOL) or [Eshane](https://github.com/eshraw).
 
 ### Step 2 : fork that repo
-No seriously, fork it. You may have the rights to commit on master directly but don't. To quote the wise words of Uncle Ben "With great power comes great responsibility". Yes we don't have to overprocess everything but we do need to be extra clean regarding our workflow since we will be working asynchronously. And we do need to be extra extra clean regarding the codebase since people might come and go on the project (cf : [Why](#why-write-a-dev-process-wiki-page-)) and commiting on Master might create conflicts for people working on their fork.
+No seriously, fork it. You may have the rights to commit on master directly but don't. To quote the wise words of Uncle Ben "With great power comes great responsibility". Yes we don't have to overprocess everything but we do need to be extra clean regarding our workflow since we will be working asynchronously. And we do need to be extra extra clean regarding the codebase since people might come and go on the project (cf : [Why](#why-write-a-dev-process-wiki-page-)) and commiting on master might create conflicts for people working on their fork.
 
 ### Step 3 : code
 * Story from the project board ? ✅ 
@@ -23,7 +23,7 @@ Well mate, you're ready to go ! Nothing much to add here 🐱
 
 ### Step 4 : ask for a pull
 Okay so what you have been working on is running on your set up. Time to merge it into master **BUT** one does not simply merge into master ! What then ? You need to create a pull request first !
-Don't know how ? Here follow the first part of this [tutorial](https://yangsu.github.io/pull-request-tutorial/). Once you have opened your pull request (PR), please notify the bastet channel on slack. That way someone will take charge of the peer review and validation needed to merge into master without risk.
+Don't know how ? Here follow the first part of this [tutorial](https://yangsu.github.io/pull-request-tutorial/). Once you have opened your pull request (PR), please notify the Bastet channel on Slack. That way someone will take charge of the peer review and validation needed to merge into master without risk.
 
 Once again, no direct commit to master, no merge of a PR without a review first. We keep it clean and we do it right.
 
