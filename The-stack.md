@@ -8,4 +8,4 @@ MEAN stands for :
 4. NodeJs, a Js runtime environment for the back-end
 
 ## What else ?
-So far [Angular Material](https://material.angular.io/) got thrown in the mix too to help speed things up regarding design.
+So far [Angular Material](https://material.angular.io/) got thrown in the mix to help speed things up regarding design.
