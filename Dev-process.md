@@ -16,14 +16,15 @@ No seriously, fork it. You may have the rights to commit on master directly but 
 
 ### Step 3 : code
 * Story from the project board ? ✅ 
-* A fork from Master to work on ? ✅ 
+* A fork from master to work on ? ✅ 
 * Your favorite coding setup ? ✅ 
 
 Well mate, you're ready to go ! Nothing much to add here 🐱 
 
 ### Step 4 : ask for a pull
-Okay so what you have been working on is running on your set up. Time to merge it into master **BUT** one does not simply merge into master ! What then ? You need to create a pull request first !
-Don't know how ? Here follow the first part of this [tutorial](https://yangsu.github.io/pull-request-tutorial/). Once you have opened your pull request (PR), please notify the Bastet channel on Slack. That way someone will take charge of the peer review and validation needed to merge into master without risk.
+Okay so what you have been working on is running on your set up. Time to merge it into master **BUT** one does not simply merge into master ! 
+What then ? You need to create a pull request first !
+Don't know how ? Here, follow the first part of this [tutorial](https://yangsu.github.io/pull-request-tutorial/). Once you have opened your pull request (PR), please notify the Bastet channel on Slack. That way someone will take charge of the peer review and validation needed to merge into master without risk.
 
 Once again, no direct commit to master, no merge of a PR without a review first. We keep it clean and we do it right.
 
