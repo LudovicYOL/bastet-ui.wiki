@@ -19,7 +19,7 @@ No seriously, fork it. You may have the rights to commit on master directly but 
 * A fork from Master to work on ? ✅ 
 * Your favorite coding setup ? ✅ 
 
-Well mate, you're ready to go ! Nothing much to had here 🐱 
+Well mate, you're ready to go ! Nothing much to add here 🐱 
 
 ### Step 4 : ask for a pull
 Okay so what you have been working on is running on your set up. Time to merge it into master **BUT** one does not simply merge into master ! What then ? You need to create a pull request first !
