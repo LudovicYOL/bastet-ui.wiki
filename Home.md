@@ -15,5 +15,5 @@ The why(s) of Bastet are rather straightforward and can be summed up as such :
 
 ## How ?
 
-[The stack](https://github.com/LudovicYOL/bastet-ui/wiki/The-stack) 🐱
-[The process](https://github.com/LudovicYOL/bastet-ui/wiki/Dev-process) 🐈 
+* [The stack](https://github.com/LudovicYOL/bastet-ui/wiki/The-stack) 🐱
+* [The process](https://github.com/LudovicYOL/bastet-ui/wiki/Dev-process) 🐈 
