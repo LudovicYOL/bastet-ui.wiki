@@ -9,3 +9,5 @@ It is just the easiest way to start producing on Bastet.
 3. **Mongo**, always remember to launch "mongod" before testing ! 
 4. **MongoDB Compass**, to check/delete/update your data directly in the database
 
+If you have any proposition, we'll be happy to hear them. 
+We tried to make the environment the simpliest but it surely can be improved ! 🌱 > 🌼
