@@ -18,3 +18,4 @@ The why(s) of Bastet are rather straightforward and can be summed up as such :
 * [The stack](https://github.com/LudovicYOL/bastet-ui/wiki/The-stack) 🐱
 * [The environment](https://github.com/LudovicYOL/bastet-ui/wiki/The-environment) :shipit: 
 * [The process](https://github.com/LudovicYOL/bastet-ui/wiki/Dev-process) 🐈 
+* [Start the application](https://github.com/LudovicYOL/bastet-ui/wiki/how-to-start-the-application) 🚀
