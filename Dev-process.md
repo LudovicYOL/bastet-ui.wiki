@@ -28,6 +28,10 @@ Don't know how ? Here, follow the first part of this [tutorial](https://yangsu.g
 
 Once again, no direct commit to master, no merge of a PR without a review first. We keep it clean and we do it right.
 
+Regarding Pull Request name & description convention : 
+* Always use the ticket number and name as the PR name
+* If you input a description regarding what needs to be double checked, please be thorough
+
 ### Step 5 : rinse and repeat !
 Well, your fork has now been merged with master or maybe it is pending approval, so what's next ? Well back to step 1 and here we go again : 
 1. Check the project board and assign yourself a story
